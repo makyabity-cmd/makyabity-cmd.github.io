@@ -108,6 +108,8 @@
   <url><loc>https://makyabity-cmd.github.io/oot/en/tracker.html</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://makyabity-cmd.github.io/oot/en/versions.html</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://makyabity-cmd.github.io/oot/hearts.html</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://makyabity-cmd.github.io/oot/enemies.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://makyabity-cmd.github.io/oot/drops.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://makyabity-cmd.github.io/oot/index.html</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://makyabity-cmd.github.io/oot/items.html</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://makyabity-cmd.github.io/oot/mq-deku.html</loc><lastmod>2026-11-11</lastmod></url>
@@ -200,6 +202,9 @@
   <url><loc>https://makyabity-cmd.github.io/tww/events/town.html</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://makyabity-cmd.github.io/tww/events/trade.html</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://makyabity-cmd.github.io/tww/figures.html</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://makyabity-cmd.github.io/tww/spoils.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://makyabity-cmd.github.io/tww/drops.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://makyabity-cmd.github.io/tww/enemy-drops.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://makyabity-cmd.github.io/tww/hearts.html</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://makyabity-cmd.github.io/tww/islands/a1.html</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://makyabity-cmd.github.io/tww/islands/a2.html</loc><lastmod>2026-11-11</lastmod></url>
@@ -254,12 +259,16 @@
   <url><loc>https://makyabity-cmd.github.io/tww/items.html</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://makyabity-cmd.github.io/tww/tracker.html</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://makyabity-cmd.github.io/tww/triforce.html</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://makyabity-cmd.github.io/oot/switch2.html</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://makyabity-cmd.github.io/oot/switch2.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://makyabity-cmd.github.io/oot/tracker-sw2.html</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://makyabity-cmd.github.io/oot/sw2-hearts.html</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://makyabity-cmd.github.io/oot/sw2-skulltulas.html</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://makyabity-cmd.github.io/oot/sw2-bosses.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://makyabity-cmd.github.io/oot/sw2-maps.html</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://makyabity-cmd.github.io/oot/sw2-enemies.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://makyabity-cmd.github.io/oot/sw2-chests.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://makyabity-cmd.github.io/oot/sw2-drops.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://makyabity-cmd.github.io/oot/sw2-scrubs.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://makyabity-cmd.github.io/oot/en/switch2.html</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://makyabity-cmd.github.io/oot/en/tracker-sw2.html</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://makyabity-cmd.github.io/oot/en/sw2-hearts.html</loc><lastmod>2026-11-17</lastmod></url>
@@ -310,6 +319,8 @@
 <url><loc>https://makyabity-cmd.github.io/mm/notebook.html</loc><lastmod>2026-11-18</lastmod></url>
 <url><loc>https://makyabity-cmd.github.io/mm/skulltulas.html</loc><lastmod>2026-11-18</lastmod></url>
 <url><loc>https://makyabity-cmd.github.io/mm/songs.html</loc><lastmod>2026-11-18</lastmod></url>
+<url><loc>https://makyabity-cmd.github.io/mm/enemies.html</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://makyabity-cmd.github.io/mm/drops.html</loc><lastmod>2026-12-11</lastmod></url>
 <url><loc>https://makyabity-cmd.github.io/mm/time.html</loc><lastmod>2026-11-18</lastmod></url>
 <url><loc>https://makyabity-cmd.github.io/mm/tracker.html</loc><lastmod>2026-11-18</lastmod></url>
 <url><loc>https://makyabity-cmd.github.io/mm/versions.html</loc><lastmod>2026-11-18</lastmod></url>
