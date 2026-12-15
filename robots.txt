@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://makyabity-cmd.github.io/sitemap.xml
+Sitemap: https://makyabity-cmd.github.io/sitemap.txt
