@@ -893,3 +893,7 @@ https://makyabity-cmd.github.io/alttp/en/story-6.html
 https://makyabity-cmd.github.io/alttp/en/story-7.html
 https://makyabity-cmd.github.io/alttp/en/tracker.html
 https://makyabity-cmd.github.io/alttp/en/versions.html
+https://makyabity-cmd.github.io/alttp/dungeon-fs.html
+https://makyabity-cmd.github.io/alttp/gba.html
+https://makyabity-cmd.github.io/alttp/en/dungeon-fs.html
+https://makyabity-cmd.github.io/alttp/en/gba.html
