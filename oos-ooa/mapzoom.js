@@ -219,3 +219,5 @@
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
 })();
+/* ゲーム切り替えに神々のトライフォースを足す */
+(function(){var c=document.currentScript,b=c?new URL("../alttp/",c.src).href:"/alttp/";function f(){var g=document.querySelector(".gameswitch");if(!g||g.querySelector('a[href*="alttp/"]'))return;var s=[].filter.call(g.querySelectorAll("a"),function(a){return !a.hasAttribute("aria-current")}).pop();if(!s)return;var e=document.documentElement.lang==="en",a=s.cloneNode(false);a.href=b+(e?"en/":"")+"index.html";a.textContent=e?"A Link to the Past":"神々のトライフォース";g.appendChild(a)}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",f);else f()})();
