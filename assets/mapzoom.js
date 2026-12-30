@@ -203,3 +203,15 @@
 })();
 /* ゲーム切り替えに神々のトライフォースを足す */
 (function(){var c=document.currentScript,b=c?new URL("../alttp/",c.src).href:"/alttp/";function f(){var g=document.querySelector(".gameswitch");if(!g||g.querySelector('a[href*="alttp/"]'))return;var s=[].filter.call(g.querySelectorAll("a"),function(a){return !a.hasAttribute("aria-current")}).pop();if(!s)return;var e=document.documentElement.lang==="en",a=s.cloneNode(false);a.href=b+(e?"en/":"")+"index.html";a.textContent=e?"A Link to the Past":"神々のトライフォース";g.appendChild(a)}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",f);else f()})();
+
+/* 上の「ほかのゲーム」に夢をみる島を足す（HTMLに無いページだけ） */
+(function () {
+  var g = document.querySelector(".gameswitch"); if (!g) return;
+  var L = [].slice.call(g.querySelectorAll("a")), t, i, h;
+  for (i = 0; i < L.length; i++) { h = L[i].getAttribute("href") || ""; if (/(^|\/)la\//.test(h)) return; if (/(^|\/)tww\//.test(h)) t = L[i]; }
+  if (!t) return;
+  var o = L.filter(function (a) { return !a.hasAttribute("aria-current"); })[0], a = document.createElement("a");
+  a.style.cssText = o.style.cssText; a.href = t.getAttribute("href").replace("tww/", "la/");
+  a.textContent = /^en/i.test(document.documentElement.lang || "") ? "Link's Awakening" : "夢をみる島";
+  g.appendChild(a);
+})();

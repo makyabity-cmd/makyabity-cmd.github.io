@@ -35,3 +35,16 @@ header.site .brand{display:inline-flex;flex-direction:column;line-height:1.2}
 header.site .brand .b1{font-size:clamp(24px,5vw,34px);font-weight:800;letter-spacing:.06em}
 header.site .brand .b2{font-size:clamp(15px,2.6vw,18px);font-weight:700}
 header.site .unoff{display:inline-block;margin-left:10px;font-size:11px;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:1px 6px;vertical-align:top}
+
+/* ゲームの並び（発売順） */
+.gameswitch a[href*="alttp/"]{order:1}
+.gameswitch a[href*="la/index.html"],.gameswitch a[href*="la/en/index.html"]{order:2}
+.gameswitch a[href*="oot/"]{order:3}
+.gameswitch a[href$="switch2.html"]{order:4}
+.gameswitch a[href*="mm/"]{order:5}
+.gameswitch a[href*="oos-ooa/"]{order:6}
+.gameswitch a[href*="tww/"]{order:7}
+.gameswitch:not(:has(a[href*="alttp/"])) a[aria-current][href="index.html"]{order:1}
+.gameswitch:not(:has(a[href*="mm/"])) a[aria-current][href="index.html"]{order:5}
+.gameswitch:not(:has(a[href*="oos-ooa/"])) a[aria-current][href="index.html"]{order:6}
+.gameswitch a[aria-current][href="index.html"]:not(:first-child){order:2}

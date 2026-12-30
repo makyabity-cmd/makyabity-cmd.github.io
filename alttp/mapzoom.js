@@ -219,3 +219,15 @@
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
 })();
+
+/* 上の「ほかのゲーム」に夢をみる島を足す（HTMLに無いページだけ） */
+(function () {
+  var g = document.querySelector(".gameswitch"); if (!g) return;
+  var L = [].slice.call(g.querySelectorAll("a")), t, i, h;
+  for (i = 0; i < L.length; i++) { h = L[i].getAttribute("href") || ""; if (/(^|\/)la\//.test(h)) return; if (/(^|\/)tww\//.test(h)) t = L[i]; }
+  if (!t) return;
+  var o = L.filter(function (a) { return !a.hasAttribute("aria-current"); })[0], a = document.createElement("a");
+  a.style.cssText = o.style.cssText; a.href = t.getAttribute("href").replace("tww/", "la/");
+  a.textContent = /^en/i.test(document.documentElement.lang || "") ? "Link's Awakening" : "夢をみる島";
+  g.appendChild(a);
+})();
