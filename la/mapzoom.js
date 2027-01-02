@@ -219,3 +219,17 @@
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
 })();
+
+/* 上のタブに夢をみる島（Switch）を足す（HTMLに無いページだけ） */
+(function () {
+  var c = document.currentScript; if (!c) return;
+  var en = /^en/i.test(document.documentElement.lang || "");
+  var u = new URL(en ? "../la-switch/en/index.html" : "../la-switch/index.html", c.src).href;
+  function f() {
+    var g = document.querySelector(".gameswitch"); if (!g || g.querySelector('a[href*="la-switch/"]')) return;
+    var L = [].slice.call(g.querySelectorAll("a")), o = L.filter(function (a) { return !a.hasAttribute("aria-current"); })[0], i, a;
+    for (i = 0; i < L.length; i++) { if (L[i].textContent === "夢をみる島") L[i].textContent = "夢をみる島（GB・DX）"; if (L[i].textContent === "Link's Awakening") L[i].textContent = "Link's Awakening (GB/DX)"; }
+    a = document.createElement("a"); a.style.cssText = o.style.cssText; a.href = u; a.textContent = en ? "Link's Awakening (Switch)" : "夢をみる島（Switch）"; g.appendChild(a);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", f); else f();
+})();

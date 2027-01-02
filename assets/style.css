@@ -40,6 +40,7 @@ header.site .unoff{display:inline-block;margin-left:10px;font-size:11px;color:va
 /* ゲームの並び（発売順） */
 .gameswitch a[href*="alttp/"]{order:1}
 .gameswitch a[href*="la/index.html"],.gameswitch a[href*="la/en/index.html"]{order:2}
+.gameswitch a[href*="la-switch/"]{order:2}
 .gameswitch a[href*="oot/"]{order:3}
 .gameswitch a[href$="switch2.html"]{order:4}
 .gameswitch a[href*="mm/"]{order:5}
